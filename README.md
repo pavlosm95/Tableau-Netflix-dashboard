@@ -24,4 +24,5 @@ https://public.tableau.com/app/profile/pavlos.mouratidis/viz/Netflix_17563180639
 ---
 
 ## 📸 Dashboard Preview
-(Screenshot will be added here)
+
+![Netflix Dashboard](netflix_dashboard.png)
