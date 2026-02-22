@@ -38,9 +38,6 @@ netflix-tableau-dashboard
 ├── README.md
 └── netflix_dashboard.png
 ```
----
-
----
 
 ## 📂 Dataset
 
@@ -59,6 +56,7 @@ The dataset includes:
 - Genre
 - Date Added
 - Duration
+---
 
 ## 📈 Key Insights
 
